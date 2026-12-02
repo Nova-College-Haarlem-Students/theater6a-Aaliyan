@@ -8,5 +8,5 @@ Route::redirect('/', '/performances');
 
 Route::resource('performances', PerformanceController::class);
 
-Route::resource('genres', GenreController::class)
-    ->only(['index', 'show']);
+Route::resource('genres', GenreController::class);
+ 

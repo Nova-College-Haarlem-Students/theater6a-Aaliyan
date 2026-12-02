@@ -1,6 +1,7 @@
 <x-layout title="All Performances">
 
     <h1>All Performances</h1>
+    <a href="{{ route('performances.create') }}">Create Performance</a>
 
     <form action="{{ route('performances.index') }}" method="GET">
         <input
